@@ -1,0 +1,226 @@
+/* ========================================
+   Navbar.css - Updated with auth UI styles
+   ======================================== */
+
+.navbar {
+  background-color: var(--navbar-bg);
+  color: var(--navbar-text);
+  padding: 0 1rem;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18);
+}
+
+.navbar-container {
+  max-width: 1300px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 60px;
+}
+
+.navbar-brand {
+  font-size: 1.3rem;
+  font-weight: 700;
+  text-decoration: none;
+  color: var(--navbar-text);
+  letter-spacing: 0.5px;
+  flex-shrink: 0;
+}
+
+/* Nav links list */
+.nav-links {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  margin: 0;
+  padding: 0;
+  flex-wrap: nowrap;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: var(--navbar-text);
+  font-size: 0.9rem;
+  transition: color 0.2s;
+  white-space: nowrap;
+}
+
+.nav-links li a:hover {
+  color: #93c5fd;
+}
+
+/* Add News link — little different style */
+.add-news-link {
+  background: rgba(255, 255, 255, 0.15) !important;
+  padding: 5px 12px !important;
+  border-radius: 20px !important;
+  font-weight: 600 !important;
+  transition: background 0.2s !important;
+}
+
+.add-news-link:hover {
+  background: rgba(255, 255, 255, 0.25) !important;
+  color: #fff !important;
+}
+
+/* Login link */
+.login-link {
+  background: var(--accent) !important;
+  color: #fff !important;
+  padding: 5px 14px !important;
+  border-radius: 20px !important;
+  font-weight: 600 !important;
+  transition: background 0.2s !important;
+}
+
+.login-link:hover {
+  background: var(--accent-hover) !important;
+}
+
+/* User info — username + role badge */
+.user-info-item {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.user-badge {
+  font-size: 0.82rem;
+  color: #93c5fd;
+  font-weight: 600;
+  white-space: nowrap;
+  max-width: 100px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Admin label badge */
+.admin-badge {
+  background: #dc2626;
+  color: #fff;
+  font-size: 0.6rem;
+  font-weight: 800;
+  padding: 2px 6px;
+  border-radius: 4px;
+  letter-spacing: 0.5px;
+}
+
+/* Logout button */
+.logout-btn {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: var(--navbar-text);
+  padding: 5px 12px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 0.82rem;
+  transition: all 0.2s;
+  white-space: nowrap;
+  font-family: inherit;
+}
+
+.logout-btn:hover {
+  background: #dc2626;
+  border-color: #dc2626;
+}
+
+/* Navbar search */
+.navbar-search-form {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.navbar-search-input {
+  padding: 6px 10px;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--navbar-text);
+  font-size: 0.82rem;
+  width: 150px;
+  outline: none;
+  transition: border 0.2s, background 0.2s;
+}
+
+.navbar-search-input::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.navbar-search-input:focus {
+  border-color: rgba(255, 255, 255, 0.6);
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.navbar-search-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 0.95rem;
+  padding: 2px;
+}
+
+/* Dark mode toggle */
+.dark-toggle-btn {
+  background: none;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: var(--navbar-text);
+  padding: 5px 10px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 0.78rem;
+  transition: background 0.2s;
+  white-space: nowrap;
+  font-family: inherit;
+}
+
+.dark-toggle-btn:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* Hamburger — hidden on desktop */
+.hamburger {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 1.4rem;
+  cursor: pointer;
+  color: var(--navbar-text);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+  .hamburger {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.7rem;
+    background: var(--navbar-bg);
+    position: absolute;
+    top: 60px;
+    left: 0;
+    width: 100%;
+    padding: 1rem 1.5rem 1.5rem;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .navbar-search-input {
+    width: 200px;
+  }
+
+  .user-badge {
+    max-width: 150px;
+  }
+}

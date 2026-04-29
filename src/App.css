@@ -1,0 +1,71 @@
+/* ========================================
+   App.css - Global styles + CSS Variables
+   CSS Variables se dark/light mode easy ho jaata hai
+   ======================================== */
+
+/* ===== LIGHT MODE — Default ===== */
+:root {
+  --bg: #f4f6f9;
+  --card-bg: #ffffff;
+  --text: #1a1a2e;
+  --text-muted: #6b7280;
+  --border: #d1d5db;
+  --navbar-bg: #1e3a8a;
+  --navbar-text: #ffffff;
+  --accent: #2563eb;
+  --accent-hover: #1d4ed8;
+  --input-bg: #ffffff;
+}
+
+/* ===== DARK MODE — body.dark class se activate hoga ===== */
+body.dark {
+  --bg: #0f172a;
+  --card-bg: #1e293b;
+  --text: #e2e8f0;
+  --text-muted: #94a3b8;
+  --border: #334155;
+  --navbar-bg: #0f172a;
+  --navbar-text: #e2e8f0;
+  --accent: #3b82f6;
+  --accent-hover: #2563eb;
+  --input-bg: #1e293b;
+}
+
+/* Apply background and text globally */
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* Main content wrapper — navbar ke neeche */
+.main-content {
+  min-height: calc(100vh - 60px - 52px);
+}
+
+/* Footer */
+.app-footer {
+  text-align: center;
+  padding: 1rem;
+  border-top: 1px solid var(--border);
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  background: var(--card-bg);
+  margin-top: auto;
+}
+
+/* 404 Not Found page */
+.not-found {
+  text-align: center;
+  padding: 5rem 1rem;
+  color: var(--text);
+}
+
+.not-found h2 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.not-found p {
+  color: var(--text-muted);
+}

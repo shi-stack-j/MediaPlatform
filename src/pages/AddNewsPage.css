@@ -1,0 +1,269 @@
+/* ========================================
+   AddNewsPage.css - Article post form ka styling
+   ======================================== */
+
+.add-news-page {
+  min-height: 100vh;
+  padding: 2rem 0 4rem;
+  background: var(--bg);
+}
+
+.add-news-container {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+/* Header */
+.add-news-header {
+  margin-bottom: 1.5rem;
+}
+
+.add-news-header h2 {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: var(--text);
+  margin-bottom: 0.4rem;
+}
+
+.posting-as {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+/* Role badge — colored pill */
+.role-badge {
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+
+.role-badge.admin {
+  background: #dc2626;
+  color: #fff;
+}
+
+.role-badge.user {
+  background: var(--accent);
+  color: #fff;
+}
+
+.user-role-label {
+  color: var(--text-muted);
+  font-size: 0.82rem;
+}
+
+/* Form */
+.add-news-form {
+  background: var(--card-bg);
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+  padding: 10px 14px;
+  border: 2px solid var(--border);
+  border-radius: 8px;
+  font-size: 0.95rem;
+  background: var(--input-bg);
+  color: var(--text);
+  outline: none;
+  transition: border-color 0.2s;
+  font-family: inherit;
+  resize: vertical;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+  border-color: var(--accent);
+}
+
+.char-count {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  text-align: right;
+}
+
+/* Two-column row for category + source */
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+/* Image upload area */
+.file-upload-area {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+/* Hidden file input — custom button se trigger */
+.file-input-hidden {
+  display: none;
+}
+
+.file-upload-label {
+  padding: 9px 18px;
+  background: var(--bg);
+  border: 2px dashed var(--border);
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.88rem;
+  color: var(--text);
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.file-upload-label:hover {
+  border-color: var(--accent);
+  background: rgba(37, 99, 235, 0.05);
+}
+
+.file-hint {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+/* Image preview */
+.image-preview-box {
+  margin-top: 0.8rem;
+  position: relative;
+  display: inline-block;
+}
+
+.image-preview-box img {
+  max-height: 220px;
+  max-width: 100%;
+  border-radius: 10px;
+  border: 2px solid var(--border);
+  object-fit: cover;
+}
+
+.remove-img-btn {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: rgba(0, 0, 0, 0.7);
+  color: #fff;
+  border: none;
+  padding: 4px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.78rem;
+  transition: background 0.2s;
+}
+
+.remove-img-btn:hover {
+  background: #dc2626;
+}
+
+/* Form error */
+.form-error {
+  background: #fef3c7;
+  color: #b45309;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 0.88rem;
+  border: 1px solid #fcd34d;
+}
+
+/* Action buttons */
+.form-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: flex-end;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--border);
+}
+
+.cancel-btn {
+  padding: 10px 20px;
+  background: none;
+  border: 1px solid var(--border);
+  color: var(--text);
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: all 0.2s;
+}
+
+.cancel-btn:hover {
+  background: var(--border);
+}
+
+.submit-btn {
+  padding: 10px 24px;
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.submit-btn:hover {
+  background: var(--accent-hover);
+  transform: translateY(-1px);
+}
+
+/* Success state */
+.add-success {
+  min-height: 60vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: var(--text);
+  gap: 0.5rem;
+}
+
+.success-icon {
+  font-size: 4rem;
+  margin-bottom: 0.5rem;
+}
+
+.add-success h2 {
+  font-size: 1.8rem;
+  font-weight: 800;
+}
+
+.add-success p {
+  color: var(--text-muted);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+  .add-news-form {
+    padding: 1.2rem;
+  }
+  .form-actions {
+    flex-direction: column;
+  }
+}

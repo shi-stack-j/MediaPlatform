@@ -1,0 +1,58 @@
+/* ========================================
+   index.css - Base reset styles
+   Yahan global browser defaults ko reset karte hain
+   ======================================== */
+
+/* Box-sizing reset — sabke liye border-box */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Root font + smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Images default pe full width nahi hoti, yeh fix karta hai */
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Links ka default underline hatao */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Buttons ke browser defaults reset karo */
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+/* Input aur textarea pe bhi font inherit karo */
+input,
+textarea {
+  font-family: inherit;
+}
+
+/* React root div full height */
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
